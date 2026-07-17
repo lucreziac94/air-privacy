@@ -2,7 +2,7 @@
 title: "AIR — Privacy Policy"
 ---
 
-*[Versione italiana](./it)*
+> 🌐 This is the English version. Leggi questa informativa in italiano: [versione italiana](./it).
 
 # AIR — Privacy Policy
 
