@@ -6,7 +6,7 @@ title: "AIR — Informativa sulla Privacy"
 
 # AIR — Informativa sulla Privacy
 
-**Data di efficacia:** 17 luglio 2026
+**Data di efficacia:** 20 luglio 2026
 
 **In breve: AIR non raccoglie, conserva né condivide alcun dato personale. Tutto ciò che l'app conosce — le tue regole, gli orari e i tuoi progressi — resta esclusivamente sul tuo dispositivo. Non abbiamo server, account, analytics né pubblicità.**
 
@@ -31,6 +31,7 @@ Per funzionare, AIR conserva le seguenti informazioni solo localmente sul tuo di
 
 - le regole di blocco che crei (tipo, orari, limiti di tempo);
 - le tue serie (streak) e la cronologia delle regole;
+- l'energia e il livello di progressione della tua mascotte;
 - la cronologia delle sessioni di respirazione;
 - le preferenze dell'app (ad esempio, se hai completato l'onboarding) e una registrazione locale dello stato del tuo abbonamento.
 
