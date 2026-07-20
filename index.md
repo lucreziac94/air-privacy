@@ -6,7 +6,7 @@ title: "AIR — Privacy Policy"
 
 # AIR — Privacy Policy
 
-**Effective date:** July 17, 2026
+**Effective date:** July 20, 2026
 
 **TL;DR: AIR does not collect, store, or share any personal data. Everything the app knows — your rules, schedules, and progress — lives only on your device. We have no servers, no accounts, no analytics, and no ads.**
 
@@ -31,6 +31,7 @@ To work, AIR keeps the following information locally on your device only:
 
 - the blocking rules you create (type, schedule, time limits);
 - your streaks and rule history;
+- your mascot's energy and level progress;
 - breathing session history;
 - app preferences (for example, whether you completed onboarding) and a local record of your subscription status.
 
